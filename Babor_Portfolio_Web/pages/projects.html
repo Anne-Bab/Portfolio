@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab Activities | Babor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/games.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="../index.html" class="logo">Babor<span>.</span></a>
+      <nav class="main-nav" id="mainNav" aria-label="Main">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html" class="active">Lab Activities</a>
+        <a href="contact.html">Contact</a>
+        <a href="thankyou.html">Thank You</a>
+      </nav>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-hero">
+      <div class="wrap">
+        <div class="page-hero-icon-wrapper">
+          <img src="../assets/img/lab-icon.svg" alt="Lab Activities icon" class="page-hero-icon" />
+        </div>
+        <p class="hero-tag">GitHub</p>
+        <h1>Projects</h1>
+        <p>Code repositories and projects on GitHub.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2 class="section-title">
+          <img src="../assets/img/lab-icon.svg" alt="" class="section-title-icon" />
+          GitHub Projects
+        </h2>
+        <p class="section-subtitle" style="margin-bottom: 2rem;">Projects and code repositories on GitHub.</p>
+        <div class="cards">
+          <article class="card">
+            <img src="../assets/img/proj-it223.svg" alt="" class="card-img" />
+            <h3>IT223 &mdash; Web Project</h3>
+            <p>Main course project from IT223, applying core front-end concepts in a structured multi-page site.</p>
+            <ul>
+              <li>HTML, CSS, JavaScript</li>
+              <li>Clean layout and organized files</li>
+            </ul>
+            <p><a href="../IT223_BABOR/it223.html">View Activity</a></p>
+          </article>
+          <article class="card">
+            <img src="../assets/img/proj-profile-card.svg" alt="" class="card-img" />
+            <h3>Profile Card (GitHub)</h3>
+            <p>Source code for the Profile Card component on GitHub.</p>
+            <ul>
+              <li>Card-style UI in pure HTML/CSS</li>
+              <li>Good typography and color balance</li>
+            </ul>
+            <p><a href="../Profile-card_Babor/profilecard.html">View Activity</a></p>
+          </article>
+          <article class="card">
+            <img src="../assets/img/proj-todo.svg" alt="" class="card-img" />
+            <h3>To‑Do List (GitHub)</h3>
+            <p>Source code for the To-Do List application on GitHub.</p>
+            <ul>
+              <li>JavaScript DOM manipulation</li>
+              <li>Simple, focused UI for practice</li>
+            </ul>
+            <p><a href="../ToDoListLab/todolistlab.html">View Activity</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section games-section">
+      <div class="wrap">
+        <h2 class="section-title">
+          <img src="../assets/img/lab-icon.svg" alt="" class="section-title-icon" />
+          Playable Games
+        </h2>
+        <p class="section-subtitle" style="margin-bottom: 2rem;">Play simple browser games as part of the lab activities.</p>
+
+        <div class="game-tabs">
+          <button type="button" class="game-tab active" data-game="tetris">Tetris</button>
+          <button type="button" class="game-tab" data-game="snake">Snake</button>
+          <button type="button" class="game-tab" data-game="chess">Chess</button>
+          <button type="button" class="game-tab" data-game="memory">Memory Match</button>
+        </div>
+
+        <div class="game-panel active" id="panel-tetris">
+          <div class="game-info">
+            <h2>Tetris</h2>
+            <p>Arrow keys or touch buttons: move & rotate. Down: soft drop. Space: hard drop. Clear lines to score!</p>
+            <div class="game-stats">
+              <span>Score: <strong id="tetris-score">0</strong></span>
+              <span>Level: <strong id="tetris-level">1</strong></span>
+              <span>Lines: <strong id="tetris-lines">0</strong></span>
+            </div>
+            <button type="button" class="btn btn-primary" id="tetris-start">Start / Pause</button>
+          </div>
+          <div class="game-canvas-wrap">
+            <canvas id="tetris-canvas" width="300" height="600" class="game-canvas"></canvas>
+            <div class="game-touch-controls tetris-controls">
+              <button type="button" class="touch-btn tetris-touch-btn" data-action="left">◀</button>
+              <button type="button" class="touch-btn tetris-touch-btn" data-action="rotate">⟳</button>
+              <button type="button" class="touch-btn tetris-touch-btn" data-action="hard-drop">⬇⬇</button>
+              <button type="button" class="touch-btn tetris-touch-btn" data-action="down">⬇</button>
+              <button type="button" class="touch-btn tetris-touch-btn" data-action="right">▶</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-panel" id="panel-snake">
+          <div class="game-info">
+            <h2>Snake</h2>
+            <p>Use the arrow keys or touch arrows below to change direction. Eat food to grow. Don't hit the walls or yourself!</p>
+            <div class="game-stats">
+              <span>Score: <strong id="snake-score">0</strong></span>
+              <span>High: <strong id="snake-high">0</strong></span>
+            </div>
+            <button type="button" class="btn btn-primary" id="snake-start">Start / Pause</button>
+          </div>
+          <div class="game-canvas-wrap">
+            <canvas id="snake-canvas" width="400" height="400" class="game-canvas"></canvas>
+            <div class="game-touch-controls snake-controls">
+              <button type="button" class="touch-btn snake-touch-btn" data-dir="up">⬆</button>
+              <button type="button" class="touch-btn snake-touch-btn" data-dir="left">⬅</button>
+              <button type="button" class="touch-btn snake-touch-btn" data-dir="down">⬇</button>
+              <button type="button" class="touch-btn snake-touch-btn" data-dir="right">➡</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="game-panel" id="panel-chess">
+          <div class="game-info">
+            <h2>Chess</h2>
+            <p>Tap a piece to select, then tap a square to move. Works with mouse or touch.</p>
+            <div class="game-stats">
+              <span>Turn: <strong id="chess-turn">White</strong></span>
+            </div>
+            <button type="button" class="btn btn-primary" id="chess-reset">New Game</button>
+          </div>
+          <div class="game-canvas-wrap chess-wrap">
+            <div class="chess-board" id="chess-board"></div>
+          </div>
+        </div>
+
+        <div class="game-panel" id="panel-memory">
+          <div class="game-info">
+            <h2>Memory Match</h2>
+            <p>Tap cards to flip. Find all pairs to win!</p>
+            <div class="game-stats">
+              <span>Moves: <strong id="memory-moves">0</strong></span>
+            </div>
+            <button type="button" class="btn btn-primary" id="memory-start">New Game</button>
+          </div>
+          <div class="memory-grid" id="memory-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="thanks">
+      <div class="wrap">
+        <h2 class="section-title">
+          <img src="../assets/img/about-icon.svg" alt="" class="section-title-icon" />
+          Thank You
+        </h2>
+        <p class="section-subtitle">Thank you for viewing my portfolio and lab activities!</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year"></span> Babor. All rights reserved. Thank you for viewing!</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/games.js"></script>
+  <script src="../assets/js/tetris.js"></script>
+  <script src="../assets/js/snake.js"></script>
+  <script src="../assets/js/chess.js"></script>
+  <script src="../assets/js/memory.js"></script>
+</body>
+</html>
